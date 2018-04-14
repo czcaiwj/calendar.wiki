@@ -2,9 +2,9 @@
 
 具体的使用方法，可以参考下面的接口文档和用法例子
 
-[添加插件到自己的小程序](https://github.com/czcaiwj/calendar/wiki/%E6%B7%BB%E5%8A%A0%E6%8F%92%E4%BB%B6%E5%88%B0%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B0%8F%E7%A8%8B%E5%BA%8F)
+1、[添加插件到自己的小程序](https://github.com/czcaiwj/calendar/wiki/%E6%B7%BB%E5%8A%A0%E6%8F%92%E4%BB%B6%E5%88%B0%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B0%8F%E7%A8%8B%E5%BA%8F)
 
-[日历属性接口文档](https://github.com/czcaiwj/calendar/wiki/%E6%97%A5%E5%8E%86%E5%B1%9E%E6%80%A7%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
+2、[日历属性接口文档](https://github.com/czcaiwj/calendar/wiki/%E6%97%A5%E5%8E%86%E5%B1%9E%E6%80%A7%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
 
-[日历事件用法](https://github.com/czcaiwj/calendar/wiki/%E6%97%A5%E5%8E%86%E4%BA%8B%E4%BB%B6%E7%94%A8%E6%B3%95)
+3、[日历事件用法](https://github.com/czcaiwj/calendar/wiki/%E6%97%A5%E5%8E%86%E4%BA%8B%E4%BB%B6%E7%94%A8%E6%B3%95)
 
